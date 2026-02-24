@@ -1,0 +1,7 @@
+﻿  Validating sources
+  Copying sources remotely to '172.105.34.221'
+  Build command not configured, skipping.
+  Invoking 'make', working directory: '/root/projects/RTU_HardwareIO/'
+  make: Nothing to be done for 'all'.
+  
+  Copying file '/root/projects/RTU_HardwareIO/librtuHardwareIO.so' to 'D:\DIGIREACH_DRIVER\RTU_HardwareIO\RTU_HardwareIO\bin\ARM\Debug\librtuHardwareIO.so'

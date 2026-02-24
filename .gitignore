@@ -1,0 +1,23 @@
+# Build output
+/build/
+/Debug/
+/Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.obj
+*.d
+
+# IDE / Editor files
+*.launch
+*.user
+*.settings/
+.vscode/
+.idea/
+
+# Backup / temporary files
+*.bak
+*.swp
+*.tmp

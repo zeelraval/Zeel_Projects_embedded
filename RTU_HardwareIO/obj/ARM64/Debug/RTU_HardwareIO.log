@@ -1,0 +1,90 @@
+﻿  Validating sources
+  Copying sources remotely to '172.105.34.221'
+  Build command not configured, skipping.
+  Invoking 'make', working directory: '/root/projects/RTU_HardwareIO/'
+  /root/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++ -Wall -fPIC -c main.cpp -o main.o
+  
+  In file included from main.h:20,
+                   from main.cpp:1:
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:57:58: note: in expansion of macro ‘LOG_HIDDEN’
+     57 |     inline static LogMessage queueBuffer[MAX_QUEUE_SIZE] LOG_HIDDEN;
+        |                                                          ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:58:45: note: in expansion of macro ‘LOG_HIDDEN’
+     58 |     inline static std::atomic<size_t> qHead LOG_HIDDEN{ 0 };
+        |                                             ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:59:45: note: in expansion of macro ‘LOG_HIDDEN’
+     59 |     inline static std::atomic<size_t> qTail LOG_HIDDEN{ 0 };
+        |                                             ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:60:46: note: in expansion of macro ‘LOG_HIDDEN’
+     60 |     inline static std::condition_variable cv LOG_HIDDEN;
+        |                                              ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:61:38: note: in expansion of macro ‘LOG_HIDDEN’
+     61 |     inline static std::mutex cvMutex LOG_HIDDEN;
+        |                                      ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:64:55: note: in expansion of macro ‘LOG_HIDDEN’
+     64 |     inline static std::vector<std::string> ringBuffer LOG_HIDDEN(RING_BUFFER_SIZE);
+        |                                                       ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:65:36: note: in expansion of macro ‘LOG_HIDDEN’
+     65 |     inline static size_t ringIndex LOG_HIDDEN = 0;
+        |                                    ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:66:40: note: in expansion of macro ‘LOG_HIDDEN’
+     66 |     inline static std::mutex ringMutex LOG_HIDDEN;
+        |                                        ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:69:45: note: in expansion of macro ‘LOG_HIDDEN’
+     69 |     inline static std::atomic<bool> running LOG_HIDDEN{ false };
+        |                                             ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:70:41: note: in expansion of macro ‘LOG_HIDDEN’
+     70 |     inline static std::thread logThread LOG_HIDDEN;
+        |                                         ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:73:41: note: in expansion of macro ‘LOG_HIDDEN’
+     73 |     inline static std::ofstream logFile LOG_HIDDEN;
+        |                                         ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:74:56: note: in expansion of macro ‘LOG_HIDDEN’
+     74 |     inline static std::atomic<bool> fileLoggingEnabled LOG_HIDDEN{ false };
+        |                                                        ^~~~~~~~~~
+  logger.hpp:3:56: warning: ‘visibility’ attribute ignored [-Wattributes]
+      3 | #define LOG_HIDDEN __attribute__((visibility("hidden")))
+        |                                                        ^
+  logger.hpp:77:50: note: in expansion of macro ‘LOG_HIDDEN’
+     77 |     inline static std::atomic<Level> globalLevel LOG_HIDDEN{ DEBUG };
+        |                                                  ^~~~~~~~~~
+  
+  /root/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++ -shared  -o librtuHardwareIO.so main.o tinyxml2.o 
+  
+  Copying file '/root/projects/RTU_HardwareIO/librtuHardwareIO.so' to 'D:\DIGIREACH_DRIVER\RTU_HardwareIO\RTU_HardwareIO\bin\ARM64\Debug\librtuHardwareIO.so'

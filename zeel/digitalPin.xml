@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<Options>
+    <Version>1.0.0</Version>
+    
+    <Drv name="digitalPin" type="DigitalPin" />
+
+            
+	<settings>
+	   <interface Name="digital_input" GPIOChip="0" />
+	   <interface Name="digital_output" GPIOChip="0" />
+    </settings>
+	
+	<Tags>
+	    <Tag Name="DITag1" Type="DI" Pin="5" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag1.s" Type="DI.s" Pin="5" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+ 	    <Tag Name="DITag2" Type="DI" Pin="6" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag2.s" Type="DI.s" Pin="6" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+   	    <Tag Name="DITag3" Type="DI" Pin="7" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag3.s" Type="DI.s" Pin="7" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+ 	    <Tag Name="DITag4" Type="DI" Pin="8" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag4.s" Type="DI.s" Pin="8" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag5" Type="DI" Pin="9" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag5.s" Type="DI.s" Pin="9" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+ 	    <Tag Name="DITag6" Type="DI" Pin="10" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag6.s" Type="DI.s" Pin="10" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+   	    <Tag Name="DITag7" Type="DI" Pin="11" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag7.s" Type="DI.s" Pin="11" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+ 	    <Tag Name="DITag8" Type="DI" Pin="26" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_input"/>
+        <Tag Name="DITag8.s" Type="DI.s" Pin="26" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_input"/>
+
+        <Tag Name="DOTag1" Type="DO" Pin="22" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_output"/>
+        <Tag Name="DOTag1.s" Type="DO.s" Pin="22" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_output"/>
+ 	    <Tag Name="DOTag2" Type="DO" Pin="23" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_output"/>
+        <Tag Name="DOTag2.s" Type="DO.s" Pin="23" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_output"/>
+   	    <Tag Name="DOTag3" Type="DO" Pin="24" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_output"/>
+        <Tag Name="DOTag3.s" Type="DO.s" Pin="24" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_output"/>
+ 	    <Tag Name="DOTag4" Type="DO" Pin="25" Quality ="0" Retain="0" Init="0" Log="0" interface="digital_output"/>
+        <Tag Name="DOTag4.s" Type="DO.s" Pin="25" Quality ="1" Retain="0" Init="0" Log="0" interface="digital_output"/>
+    </Tags> 	
+ 
+  
+</Options>
