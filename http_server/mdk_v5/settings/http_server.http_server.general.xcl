@@ -1,0 +1,15 @@
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.2\arm\bin\armproc.dll" 
+
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.2\arm\bin\armjlink2.dll" 
+
+"E:\Ethernet_To_Serial_Firmware_V1.1_till_12_08_25\Ethernet_To_Serial_Firmware_V1.1_15_07_2024\KEIL_IAR\project\at_start_f407\examples\emac\http_server\mdk_v5\Debug\Exe\template_project.out" 
+
+--plugin="C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.2\arm\bin\armbat.dll" 
+
+--device_macro="C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.2\arm\config\debugger\ArteryTek\AT32F407xx.dmac" 
+
+--flash_loader="C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.2\arm\config\flashloader\ArteryTek\AT32F407\AT32F407RCT7\FlashAT32F407RCT7.board" 
+
+
+
+
