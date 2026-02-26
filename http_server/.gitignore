@@ -1,0 +1,69 @@
+# ==============================
+# IAR Embedded Workbench files
+# ==============================
+
+# Workspace & project user files
+*.eww
+*.ewp
+*.ewd
+*.ewt
+*.ewt.bak
+
+# Debug/Release output folders
+Debug/
+Release/
+settings/
+
+# Object & dependency files
+*.o
+*.obj
+*.pbi
+*.pbd
+*.dep
+*.d
+*.su
+
+# List & map files
+*.map
+*.lst
+
+# Executables & binaries
+*.out
+*.elf
+*.hex
+*.bin
+*.srec
+*.dmp
+
+# IAR backup files
+*.bak
+
+# ==============================
+# Build folders (generic)
+# ==============================
+
+build/
+Build/
+Output/
+Objects/
+Listings/
+
+# ==============================
+# VS Code (if you use it)
+# ==============================
+
+.vscode/
+
+# ==============================
+# OS files
+# ==============================
+
+Thumbs.db
+.DS_Store
+
+# ==============================
+# Logs & temp
+# ==============================
+
+*.log
+*.tmp
